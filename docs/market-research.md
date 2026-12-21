@@ -15,6 +15,19 @@ Researched December 21, 2026. Prices below are from competitors' own sites and t
 | **Move Lite** | Not Ohio | $250 flat per item; $150/hr for multiple items; +$50 same-day | Premium end. |
 | National price guides | — | Single item within 10 miles: **$79–$149**. Dresser under 5 miles: $45–$85. Sectional 5–15 miles: $90–$175 | |
 
+### Already advertising in Akron (found in a second pass)
+
+| Who | Price | Notes |
+|---|---|---|
+| LoadUp | From $79 single bulky item, +$15 each extra | Junk *removal*, not delivery. Your Gold tier's haul-away competes with this |
+| Dropcurb | From $79, +$19 each extra | Curbside junk pickup in Akron |
+| 1-800-GOT-JUNK? (Akron) | Single-item pricing offered, no figure published | Removal |
+| Urbn Freight (Thumbtack) | Not published | Local furniture, appliance and fitness equipment *delivery*: your closest direct competitor found so far |
+| Thumbtack junk removal listing | From $120 | |
+| Craigslist "junk removal / moving help" posts (Kent, Cuyahoga Falls) | Varies | Individuals with trucks. Possible future drivers for you |
+
+No one found so far markets **Marketplace pickup and delivery** in Akron the way Lugg does in other cities. That positioning is open.
+
 **What this means:** the proven app (Lugg) doesn't serve Ohio, so the "copy what works, change the city" principle fits. The price band customers are used to is roughly **$50–$175 for one item**. Full movers ($250–$380) are too much for a $100 couch, and that's the gap you fill.
 
 ## 2. Starting prices (copied from the price ladders above)
@@ -81,4 +94,7 @@ Your end goal is matching buyers with drivers. Build it in this order, so you al
 - GoShare pay: [ShiftTracker 2026](https://shifttrackerapp.com/blog/is-goshare-worth-it-for-drivers-2026), [MoneyPantry](https://moneypantry.com/goshare-review/)
 - [IRS 2026 mileage rate](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents)
 - Insurance ranges (broker marketing, rough): [LogRock](https://www.logrock.com/commercial-truck-insurance/hotshot-trucking-insurance-cost/)
+- Akron local: [LoadUp Akron](https://goloadup.com/akron), [Dropcurb Akron](https://dropcurb.com/oh/akron), [1-800-GOT-JUNK? Akron](https://www.1800gotjunk.com/en-us/locations/cities/akron-oh), [Urbn Freight on Thumbtack](https://thumbtack.com/oh/akron/movers/urbn-freight/service/528044992531996698), [Thumbtack Akron junk removal](https://www.thumbtack.com/oh/akron/junk-removal)
+- Akron used furniture stores: [Yelp](https://www.yelp.com/search?find_desc=Used+Furniture+Stores&find_loc=Akron%2C+OH), [YellowPages](https://www.yellowpages.com/akron-oh/consignment-furniture?re=yp), [Krupp Moving guide](https://kruppmoving.com/blog/used-furniture-akron-oh/)
+- Marketplace safety: [Cleveland 19, Aug 2024](https://www.cleveland19.com/2024/08/28/2-akron-facebook-marketplace-robberies-within-hours-each-other-police-say/)
 - Ohio law: [ORC chapter 4921](https://codes.ohio.gov/ohio-revised-code/chapter-4921), [OAC 4901:2-19](https://codes.ohio.gov/ohio-administrative-code/chapter-4901:2-19)

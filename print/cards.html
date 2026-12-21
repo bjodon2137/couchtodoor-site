@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Couch To Door handout cards</title>
+<style>
+@page { size: letter; margin: 0.5in; }
+body { margin: 0; font-family: Georgia, serif; }
+.sheet { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 2.5in; gap: 0; width: 7.5in; }
+.card { border: 1px dashed #bbb; box-sizing: border-box; padding: 0.22in 0.28in; display: flex; flex-direction: column; justify-content: space-between; background: #1a2a41; color: #fff; }
+.card img { width: 2.1in; filter: brightness(0) invert(1); }
+.big { font-size: 22pt; font-weight: 700; line-height: 1.05; }
+.mid { font-size: 10.5pt; color: #f3d9ae; }
+.cta { background: #dc9f45; border-radius: 20px; padding: 5px 12px; font-size: 12pt; font-weight: 700; align-self: flex-start; }
+.small { font-size: 8.5pt; opacity: .85; }
+</style></head><body>
+<div class="sheet">
+<!-- 8 identical cards -->
+</div>
+<script>
+const c = `<div class="card">
+  <img src="../assets/images/logo.svg" alt="Couch To Door">
+  <div class="big">Love it? We'll get it home.</div>
+  <div class="mid">Furniture &amp; appliance delivery around Akron, from $59</div>
+  <div class="cta">Text (888) 362-5982</div>
+  <div class="small">Send a photo + both ZIP codes for a price · couchtodoor.com · Show this card for 10% off</div>
+</div>`;
+document.querySelector('.sheet').innerHTML = c.repeat(8);
+</script>
+</body></html>
