@@ -5,10 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Couch To Door | Marketplace &amp; OfferUp Pickup and Delivery in Akron, OH</title>
     <meta name="description" content="Bought a couch, dresser or appliance on Facebook Marketplace or OfferUp? Couch To Door picks it up and delivers it to your door in Akron, Copley, Wadsworth and nearby. Text a photo for a fast quote." />
-    <link rel="icon" href="assets/images/favicon.png" />
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <link rel="canonical" href="https://couchtodoor.com/" />
     <meta property="og:title" content="Couch To Door | Bought It? We'll Haul It." />
     <meta property="og:description" content="Marketplace and OfferUp pickup and delivery around Akron, OH. Text a photo for a quote." />
-    <meta property="og:image" content="assets/images/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://couchtodoor.com/" />
+    <meta property="og:image" content="https://couchtodoor.com/assets/images/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -16,42 +24,98 @@
       "name": "Couch To Door",
       "url": "https://couchtodoor.com",
       "telephone": "+1-888-362-5982",
-      "logo": "https://couchtodoor.com/assets/images/logo.png",
-      "areaServed": ["Akron, OH", "Copley, OH", "Wadsworth, OH", "Summit County, OH"],
+      "logo": "https://couchtodoor.com/assets/images/apple-touch-icon.png",
+      "image": "https://couchtodoor.com/assets/images/share.png",
+      "priceRange": "$59-$179",
+      "areaServed": ["Akron, OH", "Copley, OH", "Wadsworth, OH", "Cuyahoga Falls, OH", "Stow, OH", "Fairlawn, OH", "Barberton, OH", "Summit County, OH"],
       "description": "Pickup and delivery for furniture and appliances bought on Facebook Marketplace, OfferUp and Craigslist."
     }
     </script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-      body { font-family: 'Georgia', serif; }
-    </style>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              primary: '#1a2a41',
-              accent: '#dc9f45',
-              cream: '#f8f5f0'
-            },
-            fontFamily: {
-              serif: ['Georgia', 'serif']
-            },
-            animation: {
-              'fade-in': 'fadeIn 1s ease-out forwards'
-            },
-            keyframes: {
-              fadeIn: {
-                '0%': { opacity: 0 },
-                '100%': { opacity: 1 }
-              }
-            }
-          }
-        }
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What can you move?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most single items two people can carry: couches, sectionals, dressers, beds and mattresses, tables, desks, TVs, washers, dryers, grills and patio sets. We don't move pianos, safes, hot tubs or anything over about 300 pounds."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Who pays the seller?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You do, directly, before we arrive (Marketplace checkout, Venmo, cash with the seller, however you agreed). We never carry your money for the item."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to be at the pickup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Before we load, we text you photos of the item so you can confirm it's what you bought. If it isn't as described, you can cancel on the spot (see below)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When do I pay you?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After your item is delivered. We take card, Venmo, Cash App or cash."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the seller doesn't show, or the item isn't as described?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you cancel at pickup, you pay a $25 trip fee instead of the full price. Seller no-shows are charged the same $25, since we've driven out."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cancel or reschedule?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, free up to 2 hours before pickup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far do you go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Akron and nearby Summit and Medina County towns. The base price covers 15 miles total; longer trips are $2 per extra mile, and we'll tell you the total before booking."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast can you come?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually within 1–2 days. Same-day is often possible for +$30 (included with White Glove)."
+      }
+    }
+  ]
+}
     </script>
+    <link rel="stylesheet" href="assets/css/site.css" />
   </head>
-  <body class="text-primary">
+  <body class="text-primary font-serif">
+    <header class="absolute top-0 inset-x-0 z-20">
+      <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4 text-white">
+        <a href="/" class="w-44 sm:w-56"><img src="assets/images/logo.svg" alt="Couch To Door" class="w-full" style="filter: brightness(0) invert(1);" /></a>
+        <div class="flex items-center gap-5 text-sm sm:text-base">
+          <a href="#pricing" class="hidden sm:inline hover:text-accent">Pricing</a>
+          <a href="#faq" class="hidden sm:inline hover:text-accent">FAQ</a>
+          <a href="tel:+18883625982" class="border border-white rounded-full px-4 py-2 hover:bg-white hover:text-primary transition">(888) 362-5982</a>
+        </div>
+      </nav>
+    </header>
     <!-- Hero with background image -->
     <section class="relative min-h-screen flex items-center justify-center text-center px-6 py-20 bg-gradient-to-br from-primary to-[#2c4466]">
       <div class="relative z-10 text-white max-w-2xl animate-fade-in">
@@ -76,7 +140,7 @@
 
 
     <!-- How it works -->
-    <section class="py-16 bg-white text-center">
+    <section class="py-16 bg-white text-center border-t border-gray-100">
       <h2 class="text-3xl font-bold mb-6 font-serif">How It Works</h2>
       <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto px-6">
         <div>
@@ -152,8 +216,55 @@
         <a href="sms:+18883625982?&body=Hi!%20I%20need%20a%20quote.%20Item%3A%20%0APickup%20ZIP%3A%20%0ADrop-off%20ZIP%3A%20%0AStairs%3F%20" class="bg-accent hover:bg-yellow-700 text-white font-semibold px-6 py-3 rounded-full transition">💬 Text for a Quote</a>
         <a href="tel:+18883625982" class="border border-white hover:bg-white hover:text-primary font-semibold px-6 py-3 rounded-full transition">📞 Call Us</a>
       </div>
-      <p class="mt-6 text-sm opacity-80">Serving Akron, Copley, Wadsworth and nearby Summit County.</p>
+      <p class="mt-6 text-sm opacity-80">Serving Akron, Copley, Wadsworth, Cuyahoga Falls, Stow, Fairlawn, Barberton and nearby.</p>
     </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 bg-white px-6">
+      <h2 class="text-3xl font-bold mb-8 font-serif text-center">Questions</h2>
+      <div class="max-w-3xl mx-auto space-y-4">
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">What can you move?</summary>
+          <p class="mt-3">Most single items two people can carry: couches, sectionals, dressers, beds and mattresses, tables, desks, TVs, washers, dryers, grills and patio sets. We don't move pianos, safes, hot tubs or anything over about 300 pounds.</p>
+        </details>
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">Who pays the seller?</summary>
+          <p class="mt-3">You do, directly, before we arrive (Marketplace checkout, Venmo, cash with the seller, however you agreed). We never carry your money for the item.</p>
+        </details>
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">Do I need to be at the pickup?</summary>
+          <p class="mt-3">No. Before we load, we text you photos of the item so you can confirm it's what you bought. If it isn't as described, you can cancel on the spot (see below).</p>
+        </details>
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">When do I pay you?</summary>
+          <p class="mt-3">After your item is delivered. We take card, Venmo, Cash App or cash.</p>
+        </details>
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">What if the seller doesn't show, or the item isn't as described?</summary>
+          <p class="mt-3">If you cancel at pickup, you pay a $25 trip fee instead of the full price. Seller no-shows are charged the same $25, since we've driven out.</p>
+        </details>
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">Can I cancel or reschedule?</summary>
+          <p class="mt-3">Yes, free up to 2 hours before pickup.</p>
+        </details>
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">How far do you go?</summary>
+          <p class="mt-3">Akron and nearby Summit and Medina County towns. The base price covers 15 miles total; longer trips are $2 per extra mile, and we'll tell you the total before booking.</p>
+        </details>
+        <details class="bg-cream rounded p-5">
+          <summary class="font-bold cursor-pointer">How fast can you come?</summary>
+          <p class="mt-3">Usually within 1–2 days. Same-day is often possible for +$30 (included with White Glove).</p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="bg-primary text-white text-center py-10 px-6 border-t border-white/10">
+      <img src="assets/images/logo.svg" alt="Couch To Door" class="w-48 mx-auto mb-4" style="filter: brightness(0) invert(1);" />
+      <p class="mb-2">Marketplace, OfferUp &amp; Craigslist pickup and delivery</p>
+      <p class="mb-2">Akron · Copley · Wadsworth · Cuyahoga Falls · Stow · Fairlawn · Barberton</p>
+      <p class="mb-4"><a href="tel:+18883625982" class="underline">(888) 362-5982</a> · <a href="sms:+18883625982" class="underline">Text us</a></p>
+      <p class="text-sm opacity-70">&copy; 2026 Couch To Door</p>
+    </footer>
 
     <!-- Floating Text Button -->
     <a href="sms:+18883625982?&body=Hi!%20I%20need%20a%20quote." class="fixed bottom-6 right-6 bg-accent text-white px-5 py-3 rounded-full shadow-lg hover:bg-yellow-700 transition">💬 Text Us</a>
