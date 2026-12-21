@@ -3,7 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Couch To Door</title>
+    <title>Couch To Door | Marketplace &amp; OfferUp Pickup and Delivery in Akron, OH</title>
+    <meta name="description" content="Bought a couch, dresser or appliance on Facebook Marketplace or OfferUp? Couch To Door picks it up and delivers it to your door in Akron, Copley, Wadsworth and nearby. Text a photo for a fast quote." />
+    <link rel="icon" href="assets/images/favicon.png" />
+    <meta property="og:title" content="Couch To Door | Bought It? We'll Haul It." />
+    <meta property="og:description" content="Marketplace and OfferUp pickup and delivery around Akron, OH. Text a photo for a quote." />
+    <meta property="og:image" content="assets/images/logo.png" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Couch To Door",
+      "url": "https://couchtodoor.com",
+      "telephone": "+1-888-362-5982",
+      "logo": "https://couchtodoor.com/assets/images/logo.png",
+      "areaServed": ["Akron, OH", "Copley, OH", "Wadsworth, OH", "Summit County, OH"],
+      "description": "Pickup and delivery for furniture and appliances bought on Facebook Marketplace, OfferUp and Craigslist."
+    }
+    </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
       body { font-family: 'Georgia', serif; }
@@ -36,12 +53,14 @@
   </head>
   <body class="text-primary">
     <!-- Hero with background image -->
-    <section class="relative min-h-screen flex items-center justify-center text-center px-6 py-20 bg-cover bg-center" style="background-image: url('https://cdn.openai.com/chat-assets/user-media/generated-hero-bg.jpg');">
-      <div class="absolute inset-0 bg-primary bg-opacity-60"></div>
+    <section class="relative min-h-screen flex items-center justify-center text-center px-6 py-20 bg-gradient-to-br from-primary to-[#2c4466]">
       <div class="relative z-10 text-white max-w-2xl animate-fade-in">
         <h1 class="text-5xl md:text-6xl font-bold font-serif mb-4">Bought It? We’ll Haul It.</h1>
         <p class="text-xl md:text-2xl mb-8">From Couch to Door, we help move your Marketplace finds safely and affordably—right to your door.</p>
-        <a href="#estimate" class="bg-accent hover:bg-yellow-700 text-white font-semibold px-6 py-3 rounded-full transition">Get a Quote</a>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#estimate" class="bg-accent hover:bg-yellow-700 text-white font-semibold px-6 py-3 rounded-full transition">Get a Quote</a>
+          <a href="tel:+18883625982" class="border border-white hover:bg-white hover:text-primary text-white font-semibold px-6 py-3 rounded-full transition">Call (888) 362-5982</a>
+        </div>
       </div>
     </section>
 
@@ -99,9 +118,24 @@
       </div>
     </section>
 
-    <!-- Floating Text Button -->
-    <a href="sms:+18883625982" class="fixed bottom-6 right-6 bg-accent text-white px-5 py-3 rounded-full shadow-lg hover:bg-yellow-700 transition">💬 Text Us</a>
+    <!-- Quote (the hero's "Get a Quote" button lands here) -->
+    <section id="estimate" class="bg-primary text-white py-16 text-center px-6">
+      <h2 class="text-3xl font-bold mb-4 font-serif">Get a Quote in Minutes</h2>
+      <p class="text-lg mb-8 max-w-2xl mx-auto">Text us these three things and we'll reply with a price:</p>
+      <ol class="max-w-md mx-auto text-left space-y-3 text-lg mb-10 list-decimal list-inside">
+        <li>A screenshot or link of the listing</li>
+        <li>Pickup and drop-off ZIP codes (or cities)</li>
+        <li>Stairs on either end? When do you need it?</li>
+      </ol>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="sms:+18883625982?&body=Hi!%20I%20need%20a%20quote.%20Item%3A%20%0APickup%20ZIP%3A%20%0ADrop-off%20ZIP%3A%20%0AStairs%3F%20" class="bg-accent hover:bg-yellow-700 text-white font-semibold px-6 py-3 rounded-full transition">💬 Text for a Quote</a>
+        <a href="tel:+18883625982" class="border border-white hover:bg-white hover:text-primary font-semibold px-6 py-3 rounded-full transition">📞 Call Us</a>
+      </div>
+      <p class="mt-6 text-sm opacity-80">Serving Akron, Copley, Wadsworth and nearby Summit County.</p>
+    </section>
 
-    <!-- Original content remains below... -->
+    <!-- Floating Text Button -->
+    <a href="sms:+18883625982?&body=Hi!%20I%20need%20a%20quote." class="fixed bottom-6 right-6 bg-accent text-white px-5 py-3 rounded-full shadow-lg hover:bg-yellow-700 transition">💬 Text Us</a>
+
   </body>
 </html>
