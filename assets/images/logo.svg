@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-label="Couch To Door">
+  <g transform="translate(4,10)">
+    <rect x="0" y="18" width="52" height="22" rx="5" fill="#dc9f45"/>
+    <rect x="6" y="6" width="40" height="18" rx="5" fill="#dc9f45"/>
+    <rect x="-2" y="14" width="10" height="26" rx="4" fill="#c4882f"/>
+    <rect x="44" y="14" width="10" height="26" rx="4" fill="#c4882f"/>
+    <rect x="4" y="40" width="4" height="8" fill="#c4882f"/>
+    <rect x="44" y="40" width="4" height="8" fill="#c4882f"/>
+  </g>
+  <text x="72" y="46" font-family="Georgia, serif" font-size="34" font-weight="700" fill="currentColor">Couch To Door</text>
+</svg>
